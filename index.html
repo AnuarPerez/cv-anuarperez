@@ -3,143 +3,184 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <meta name="description" content="CV de Anuar de Jesús Pérez Villadiego — Desarrollador Web Junior. HTML, CSS, JavaScript, PHP y MySQL." />
-  <title>CV - Anuar de Jesús Pérez Villadiego | Desarrollador Web Junior</title>
+  <meta name="description" content="CV de Anuar de Jesús Pérez Villadiego — Tecnólogo en Análisis y Desarrollo de Software | Gestión de Datos y Sistemas Web." />
+  <meta property="og:title" content="CV — Anuar de Jesús Pérez Villadiego" />
+  <meta property="og:description" content="Tecnólogo en Análisis y Desarrollo de Software | Gestión de Datos, Reportes y Desarrollo Web Full-Stack." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://i.ibb.co/V0mFBnS2/Imagen-de-Whats-App-2025-11-04-a-las-19-07-07-acf8878c.jpg" />
+  <title>CV - Anuar de Jesús Pérez Villadiego | Datos y Desarrollo Web</title>
   <link rel="icon" href="https://i.ibb.co/ZzLQMDfY/desarrollo-web.png">
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&family=Roboto+Mono:wght@300;400;700&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&family=Roboto+Mono:wght@400;700&display=swap" rel="stylesheet">
   <style>
     :root{
       --bg:#05060a; --card:#0b1020; --accent1:#6ee7b7; --accent2:#7dd3fc;
-      --muted:#98a0b3; --glass-border: rgba(255,255,255,0.06);
+      --muted:#98a0b3; --glass-border:rgba(255,255,255,0.06);
       --maxw:980px; --text:#e6eef8;
-      font-family:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial;
+      font-family:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;
     }
     *{box-sizing:border-box;margin:0;padding:0}
-    html,body{height:100%;background:
-      radial-gradient(1200px 600px at 10% 10%, rgba(34,197,94,0.06), transparent),
-      radial-gradient(900px 500px at 90% 90%, rgba(96,165,250,0.04), transparent),
-      var(--bg); color:var(--text);overflow:hidden}
-    #loader{position:fixed;inset:0;z-index:9999;display:flex;align-items:center;justify-content:center;flex-direction:column;
-      background:linear-gradient(180deg,#020617cc,#000000ee);transition:opacity .4s ease}
+    html,body{
+      min-height:100dvh;
+      background:
+        radial-gradient(1200px 600px at 10% 10%, rgba(34,197,94,0.06), transparent),
+        radial-gradient(900px 500px at 90% 90%, rgba(96,165,250,0.04), transparent),
+        var(--bg);
+      color:var(--text);
+      overflow-x:hidden;
+    }
+    #loader{
+      position:fixed;inset:0;z-index:9999;display:flex;align-items:center;justify-content:center;flex-direction:column;
+      background:linear-gradient(180deg,#020617e6,#000000f2);transition:opacity .35s ease;cursor:pointer;
+    }
     #loader.fade-out{opacity:0;pointer-events:none}
-    .loader-inner{max-width:600px;width:90%;padding:24px;border-radius:12px;border:1px solid rgba(255,255,255,0.05);background:rgba(6,10,20,0.8);backdrop-filter:blur(10px);text-align:center}
-    .typing {font-family:'Roboto Mono',monospace;color:var(--accent2);font-size:16px;border-right:2px solid var(--accent2);white-space:nowrap;overflow:hidden;display:inline-block}
-    #main{opacity:0;filter:blur(10px);transition:opacity .5s ease, filter .5s ease;min-height:100vh;overflow-y:auto;height:100vh;padding:20px}
-    #main.show{opacity:1;filter:blur(0)}
+    .loader-inner{max-width:520px;width:90%;padding:24px;border-radius:12px;border:1px solid rgba(255,255,255,0.08);background:rgba(6,10,20,0.9);backdrop-filter:blur(10px);text-align:center}
+    .typing{font-family:'Roboto Mono',monospace;color:var(--accent2);font-size:15px;border-right:2px solid var(--accent2);white-space:nowrap;overflow:hidden;display:inline-block;max-width:100%}
+    #main{opacity:0;transition:opacity .4s ease;padding:24px 16px}
+    #main.show{opacity:1}
     .wrap{max-width:var(--maxw);margin:0 auto;padding:30px;border-radius:20px;background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));box-shadow:0 10px 40px rgba(0,0,0,0.5);border:1px solid var(--glass-border)}
     header{display:flex;align-items:center;gap:20px;flex-wrap:wrap;margin-bottom:24px}
-    .avatar{width:80px;height:80px;border-radius:50%;background:#1e293b;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:24px;color:var(--accent2);overflow:hidden;border:2px solid var(--accent1)}
+    .avatar{width:80px;height:80px;border-radius:50%;background:#1e293b;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:24px;color:var(--accent2);overflow:hidden;border:2px solid var(--accent1);flex-shrink:0}
     .avatar img{width:100%;height:100%;object-fit:cover}
     h1{font-size:22px;color:var(--accent2);margin-bottom:4px}
-    p.lead{color:var(--text);font-size:15px;font-weight:600;margin-bottom:8px}
+    p.lead{color:var(--text);font-size:14.5px;font-weight:600;margin-bottom:6px}
     .badges{display:flex;gap:8px;flex-wrap:wrap}
     .badge{font-size:11px;padding:4px 10px;border-radius:999px;border:1px solid rgba(110,231,183,.3);color:var(--accent1);background:rgba(110,231,183,.05)}
     .badge.blue{border-color:rgba(125,211,252,.3);color:var(--accent2);background:rgba(125,211,252,.05)}
     .header-actions{margin-left:auto;display:flex;gap:10px}
+    @media (max-width:680px){.header-actions{margin-left:0;width:100%}.header-actions .btn{flex:1}}
     .kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:24px}
-    @media (max-width:700px){.kpis{grid-template-columns:repeat(2,1fr)}}
+    @media (max-width:600px){.kpis{grid-template-columns:1fr}}
     .kpi{padding:14px 10px;border-radius:10px;border:1px solid var(--glass-border);background:rgba(255,255,255,0.02);text-align:center}
     .kpi b{display:block;font-size:20px;color:var(--accent1)}
     .kpi span{font-size:11px;color:var(--muted)}
-    .grid{display:grid;grid-template-columns:1fr 320px;gap:24px}
+    .grid{display:grid;grid-template-columns:1fr 310px;gap:24px}
     @media (max-width:900px){.grid{grid-template-columns:1fr}}
     .card{background:rgba(255,255,255,0.01);padding:20px;border-radius:12px;border:1px solid var(--glass-border);margin-bottom:20px}
-    .section-title{display:flex;align-items:center;justify-content:space-between;margin-bottom:16px;border-bottom:1px solid var(--glass-border);padding-bottom:8px}
-    .section-title h3{font-size:14px;color:var(--accent1);text-transform:uppercase;letter-spacing:1px}
+    .section-title{display:flex;align-items:center;justify-content:space-between;margin-bottom:14px;border-bottom:1px solid var(--glass-border);padding-bottom:8px}
+    .section-title h3{font-size:13.5px;color:var(--accent1);text-transform:uppercase;letter-spacing:1px}
     .muted{color:var(--muted);font-size:13px}
     .project{padding:14px;border-radius:8px;margin-bottom:12px;background:rgba(255,255,255,0.02);border:1px solid transparent;transition:all .2s}
+    .project:last-child{margin-bottom:0}
     .project:hover{border-color:var(--accent2);transform:translateY(-2px)}
     .project h4{margin:0 0 6px;color:var(--accent2);font-size:15px}
-    .impact{font-size:12px;color:var(--accent1);font-weight:600;margin-top:6px}
+    .impact{font-size:12px;color:var(--accent1);font-weight:600;margin-top:8px}
     a.proj-link{color:var(--accent2);text-decoration:underline;text-underline-offset:3px;font-weight:600}
     a.proj-link:hover{color:var(--accent1)}
-    .skills{display:flex;flex-wrap:wrap;gap:8px}
-    .chip{background:rgba(255,255,255,0.05);padding:6px 12px;border-radius:999px;font-size:12px;color:var(--muted);border:1px solid var(--glass-border)}
-    .group-title{font-size:11px;color:var(--accent2);margin:12px 0 8px;text-transform:uppercase;letter-spacing:0.5px}
+    .skills{display:flex;flex-wrap:wrap;gap:7px}
+    .chip{background:rgba(255,255,255,0.05);padding:5px 11px;border-radius:999px;font-size:12px;color:var(--muted);border:1px solid var(--glass-border)}
+    .group-title{font-size:11px;color:var(--accent2);margin:12px 0 7px;text-transform:uppercase;letter-spacing:0.5px}
+    .group-title:first-of-type{margin-top:0}
     .timeline{position:relative;padding-left:18px;border-left:2px solid var(--glass-border)}
     .time-item{position:relative;padding-bottom:16px}
+    .time-item:last-child{padding-bottom:0}
     .time-item::before{content:'';position:absolute;left:-25px;top:4px;width:12px;height:12px;border-radius:50%;background:var(--accent1);box-shadow:0 0 10px var(--accent1)}
     .time-item strong{color:var(--text);font-size:14px}
-    .time-item ul{margin:6px 0 0 16px;color:var(--muted);font-size:13px;line-height:1.5}
-    .btn{padding:8px 16px;border-radius:8px;font-weight:600;font-size:13px;cursor:pointer;border:none;transition:all .2s}
+    .time-item ul{margin:6px 0 0 16px;color:var(--muted);font-size:13px;line-height:1.55}
+    .time-item li{margin-bottom:4px}
+    .edu-list{margin:0;padding-left:18px;color:var(--muted);font-size:13px;line-height:1.75}
+    .edu-list strong{color:var(--text);font-weight:600}
+    .btn{padding:9px 16px;border-radius:8px;font-weight:600;font-size:13px;cursor:pointer;border:none;transition:all .2s;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
     .btn-primary{background:var(--accent1);color:#000}
     .btn-primary:hover{background:#5eead4}
     .btn-ghost{background:transparent;color:var(--accent2);border:1px solid var(--accent2)}
     .btn-ghost:hover{background:rgba(125,211,252,0.1)}
-    #contactModal{position:fixed;inset:0;background:rgba(0,0,0,0.8);backdrop-filter:blur(5px);display:none;align-items:center;justify-content:center;z-index:10000}
+    #contactModal{position:fixed;inset:0;background:rgba(0,0,0,0.8);backdrop-filter:blur(5px);display:none;align-items:center;justify-content:center;z-index:10000;padding:16px}
     #contactModal.show{display:flex}
-    .modal-content{background:var(--card);padding:30px;border-radius:16px;border:1px solid var(--glass-border);width:90%;max-width:350px;text-align:center;position:relative}
-    .contact-item{display:flex;align-items:center;gap:12px;color:var(--text);text-decoration:none;padding:10px 0;border-bottom:1px solid var(--glass-border);font-size:14px}
+    .modal-content{background:var(--card);padding:28px 24px;border-radius:16px;border:1px solid var(--glass-border);width:100%;max-width:360px;text-align:center;position:relative}
+    .contact-item{display:flex;align-items:center;gap:12px;color:var(--text);text-decoration:none;padding:11px 0;border-bottom:1px solid var(--glass-border);font-size:14px}
     .contact-item:last-child{border:none}
     .contact-item:hover{color:var(--accent2)}
+    .ext-links{display:flex;flex-direction:column;gap:8px;margin-top:8px}
+    .ext-link{display:flex;align-items:center;justify-content:space-between;padding:8px 12px;border-radius:8px;background:rgba(255,255,255,0.03);border:1px solid var(--glass-border);color:var(--text);text-decoration:none;font-size:12.5px;transition:border-color .2s}
+    .ext-link:hover{border-color:var(--accent2);color:var(--accent2)}
 
-    /* PLANTILLA HARVARD OCULTA EN NAVEGACIÓN WEB */
-    #harvardContainer {
-      display: none;
-    }
+    /* PLANTILLA ATS LIMPIA OCULTA EN NAVEGACIÓN WEB */
+    #harvardContainer{display:none}
 
-    /* REGLAS DE IMPRESIÓN / DESCARGA PDF NATIVA */
+    /* REGLAS DE IMPRESIÓN / DESCARGA PDF DE UNA SOLA PÁGINA */
     @media print {
-      @page { size: A4; margin: 12mm 15mm; }
+      @page { size: A4; margin: 11mm 14mm; }
       body, html { background: #ffffff !important; color: #000000 !important; overflow: visible !important; height: auto !important; }
       #loader, #contactModal, #main { display: none !important; }
-      
+
       #harvardContainer {
         display: block !important;
         width: 100% !important;
         background: #ffffff !important;
-        color: #000000 !important;
-        font-family: 'Times New Roman', Times, serif !important;
-        line-height: 1.35 !important;
+        color: #111111 !important;
+        font-family: Arial, Helvetica, sans-serif !important;
+        line-height: 1.32 !important;
       }
       #harvardContainer h2 {
-        font-size: 20pt;
+        font-size: 16.5pt;
         text-transform: uppercase;
-        text-align: center;
+        text-align: left;
         margin-bottom: 2pt;
-        font-weight: bold;
+        font-weight: 700;
+        color: #000000;
+        letter-spacing: 0.3pt;
+      }
+      #harvardContainer .h-subtitle {
+        text-align: left;
+        font-size: 10pt;
+        font-weight: 700;
+        color: #222222;
+        margin-bottom: 2pt;
       }
       #harvardContainer .h-contact {
-        text-align: center;
-        font-size: 10.5pt;
-        font-family: Arial, sans-serif;
-        margin-bottom: 12pt;
-        color: #222222;
+        text-align: left;
+        font-size: 9pt;
+        margin-bottom: 9pt;
+        color: #333333;
+      }
+      #harvardContainer .h-contact a,
+      #harvardContainer .h-item-header a {
+        color: #111111 !important;
+        text-decoration: none !important;
       }
       #harvardContainer .h-section {
-        font-size: 11pt;
+        font-size: 10pt;
         text-transform: uppercase;
-        font-weight: bold;
-        border-bottom: 1px solid #000000;
-        margin-top: 10pt;
+        font-weight: 700;
+        border-bottom: 1.2px solid #000000;
+        margin-top: 8pt;
         margin-bottom: 4pt;
-        padding-bottom: 1pt;
+        padding-bottom: 1.5pt;
         letter-spacing: 0.5pt;
+        color: #000000;
       }
       #harvardContainer p, #harvardContainer li {
-        font-size: 10pt;
-        line-height: 1.35;
-        text-align: justify;
+        font-size: 9.3pt;
+        line-height: 1.32;
+        text-align: left;
+        color: #111111;
       }
       #harvardContainer ul {
-        margin-left: 16pt;
+        margin-left: 14pt;
         margin-top: 2pt;
+        margin-bottom: 3pt;
       }
       #harvardContainer li {
-        margin-bottom: 2pt;
+        margin-bottom: 1.5pt;
       }
       #harvardContainer .h-item-header {
         display: flex;
         justify-content: space-between;
-        font-weight: bold;
-        font-size: 10.5pt;
-        margin-top: 4pt;
+        font-weight: 700;
+        font-size: 9.5pt;
+        margin-top: 3pt;
       }
       #harvardContainer .h-item-sub {
         display: flex;
         justify-content: space-between;
         font-style: italic;
-        font-size: 10pt;
+        font-size: 9pt;
+        color: #333333;
+        margin-bottom: 2pt;
+      }
+      #harvardContainer .h-skills p {
         margin-bottom: 2pt;
       }
     }
@@ -147,20 +188,21 @@
 </head>
 <body>
 
-  <div id="loader">
+  <div id="loader" title="Clic para omitir">
     <div class="loader-inner">
-      <div style="color:var(--accent1);font-weight:700;margin-bottom:16px;letter-spacing:1px">CARGANDO PERFIL</div>
+      <div style="color:var(--accent1);font-weight:700;margin-bottom:12px;letter-spacing:1px;font-size:13px">CARGANDO PERFIL</div>
       <div class="typing" id="typing"></div>
     </div>
   </div>
 
-  <div id="contactModal">
+  <div id="contactModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
     <div class="modal-content">
-      <button class="btn-ghost" style="position:absolute;top:10px;right:10px;border:none;background:none;color:white;font-size:20px;cursor:pointer" onclick="document.getElementById('contactModal').classList.remove('show')">&times;</button>
-      <h3 style="color:var(--accent1);margin-bottom:20px">Contacto Directo</h3>
+      <button style="position:absolute;top:10px;right:14px;border:none;background:none;color:var(--muted);font-size:22px;cursor:pointer" onclick="closeModal()" aria-label="Cerrar">&times;</button>
+      <h3 id="modalTitle" style="color:var(--accent1);margin-bottom:16px">Contacto Directo</h3>
       <a href="mailto:adjperez2003@gmail.com" class="contact-item"><span>📧</span> adjperez2003@gmail.com</a>
       <a href="tel:+573017738791" class="contact-item"><span>📱</span> +57 301 773 8791</a>
-      <a href="https://wa.me/573017738791" target="_blank" class="contact-item"><span>💬</span> WhatsApp Directo</a>
+      <a href="https://wa.me/573017738791" target="_blank" rel="noopener" class="contact-item"><span>💬</span> WhatsApp Directo</a>
+      <a href="https://www.linkedin.com/in/TU-USUARIO-LINKEDIN" target="_blank" rel="noopener" class="contact-item"><span>🔗</span> Perfil de LinkedIn</a>
     </div>
   </div>
 
@@ -168,57 +210,57 @@
   <main id="main">
     <div class="wrap" id="cvContent">
       <header>
-        <div class="avatar">
-          <img src="https://i.ibb.co/V0mFBnS2/Imagen-de-Whats-App-2025-11-04-a-las-19-07-07-acf8878c.jpg" alt="Anuar">
+        <div class="avatar" id="avatarBox">
+          <img src="https://i.ibb.co/V0mFBnS2/Imagen-de-Whats-App-2025-11-04-a-las-19-07-07-acf8878c.jpg" alt="Anuar de Jesús Pérez Villadiego" onerror="this.remove();document.getElementById('avatarBox').textContent='AP';">
         </div>
         <div>
           <h1>Anuar de Jesús Pérez Villadiego</h1>
-          <p class="lead">Desarrollador Web Junior · Full-Stack & Interfaces</p>
-          <p class="muted">Corozal, Sucre – Colombia · 100% Remoto</p>
+          <p class="lead">Tecnólogo en Análisis y Desarrollo de Software · Gestión de Datos y Sistemas Web</p>
+          <p class="muted">Corozal, Sucre, Colombia · 100 % Remoto · Disponibilidad inmediata</p>
           <div class="badges" style="margin-top:8px">
-            <span class="badge">HTML5 · CSS3 · JS</span>
-            <span class="badge blue">PHP · MySQL</span>
-            <span class="badge blue">Desarrollo Asistido por IA</span>
+            <span class="badge">SQL · MySQL · Excel Intermedio</span>
+            <span class="badge blue">HTML5 · CSS3 · JS · PHP</span>
+            <span class="badge blue">Reporting & Dashboards</span>
           </div>
         </div>
-        <div class="header-actions no-print">
-          <button class="btn btn-ghost" onclick="window.print()">⬇ PDF</button>
-          <button class="btn btn-primary" onclick="document.getElementById('contactModal').classList.add('show')">Contactar</button>
+        <div class="header-actions">
+          <button class="btn btn-ghost" onclick="window.print()">⬇ Descargar PDF</button>
+          <button class="btn btn-primary" onclick="openModal()">Contactar</button>
         </div>
       </header>
 
       <div class="kpis">
-        <div class="kpi"><b>+1</b><span>Año de experiencia</span></div>
+        <div class="kpi"><b>+1</b><span>Año de experiencia operativa y digital</span></div>
         <div class="kpi"><b>3</b><span>Sistemas en producción</span></div>
-        <div class="kpi"><b>100%</b><span>Enfoque remoto</span></div>
+        <div class="kpi"><b>100 %</b><span>Enfoque remoto</span></div>
       </div>
 
       <div class="grid">
         <section>
           <div class="card">
             <div class="section-title"><h3>Perfil Profesional</h3></div>
-            <p class="muted" style="line-height:1.6">Desarrollador web junior especializado en construir interfaces adaptadas a móviles, tabletas y computadores. Combino <strong>HTML, CSS y JavaScript</strong> con backend en <strong>PHP y MySQL</strong> para crear sistemas completos en producción. Aplico metodologías ágiles y <strong>desarrollo asistido por IA</strong> para optimizar procesos y garantizar entregas eficientes.</p>
+            <p class="muted" style="line-height:1.6">Tecnólogo en Análisis y Desarrollo de Software con formación complementaria en análisis de datos y experiencia en gestión de información, control operativo y desarrollo de sistemas web. Combino <strong>Excel Intermedio, SQL (MySQL)</strong> y tecnologías web (<strong>HTML, CSS, JavaScript, PHP</strong>) para recopilar, validar y estructurar registros, elaborar reportes periódicos e implementar tableros de seguimiento en modalidad 100 % remota.</p>
           </div>
 
           <div class="card">
-            <div class="section-title"><h3>Experiencia</h3></div>
+            <div class="section-title"><h3>Experiencia Laboral</h3></div>
             <div class="timeline">
               <div class="time-item">
                 <strong>Desarrollador Web Full-Stack (Freelance)</strong>
-                <div class="muted">Feb 2026 – Actualidad</div>
+                <div class="muted">Proyectos Independientes · Feb 2026 – Oct 2026 · Remoto</div>
                 <ul>
-                  <li>Desarrollo integral de plataformas corporativas para gestión de flotas y control de talleres, incluyendo <a href="https://www.fleetmaint.com.co" target="_blank" class="proj-link">Fleet Maint</a> y <a href="https://fleet360.com.co" target="_blank" class="proj-link">Fleet360</a> (PHP, JS, MySQL).</li>
-                  <li>Implementación de flujos mediante desarrollo asistido por IA para acelerar la lógica de negocio y depuración de código.</li>
-                  <li>Migración exitosa de registros históricos desde hojas de cálculo a bases de datos relacionales sin pérdida de información.</li>
-                  <li>Implementación de e-commerce <a href="https://carpioli.com" target="_blank" class="proj-link">Carpioli</a> en WordPress con pasarelas de pagos online.</li>
+                  <li>Desarrollo de plataformas web corporativas para gestión operativa y control de talleres, incluyendo <a href="https://www.fleetmaint.com.co" target="_blank" rel="noopener" class="proj-link">Fleet Maint</a> y <a href="https://fleet360.com.co" target="_blank" rel="noopener" class="proj-link">Fleet360</a> (PHP, JavaScript, MySQL).</li>
+                  <li>Recopilación, validación y migración de registros históricos desde hojas de cálculo hacia bases de datos relacionales sin pérdida de información.</li>
+                  <li>Implementación de tableros de seguimiento para visualizar indicadores operativos, estados de atención y tiempos de respuesta (SLA).</li>
+                  <li>Implementación de tienda virtual <a href="https://carpioli.com" target="_blank" rel="noopener" class="proj-link">Carpioli</a> en WordPress con pasarelas de pagos online.</li>
                 </ul>
               </div>
               <div class="time-item">
                 <strong>Auxiliar de Flota y Datos</strong>
-                <div class="muted">Ago 2024 – Feb 2025</div>
+                <div class="muted">Logística Integral Consultoría y Servicios S.A.S · Ago 2024 – Feb 2025</div>
                 <ul>
-                  <li>Diseño e implementación autónoma de app en AppSheet para digitalizar registro de novedades mecánicas.</li>
-                  <li>Gestión de disponibilidad de vehículos y reportes estratégicos con Excel Avanzado.</li>
+                  <li>Diseño e implementación autónoma de aplicación en AppSheet para digitalizar y validar el registro diario de novedades mecánicas.</li>
+                  <li>Control de disponibilidad de vehículos, actualización de registros operativos y elaboración de reportes periódicos con Excel Intermedio.</li>
                 </ul>
               </div>
             </div>
@@ -226,39 +268,39 @@
 
           <div class="card">
             <div class="section-title"><h3>Proyectos Destacados</h3></div>
-            
-            <div class="project">
-              <h4><a href="https://www.fleetmaint.com.co" target="_blank" class="proj-link">Fleet Maint</a> <span class="badge" style="float:right;font-size:10px">En Producción</span></h4>
-              <div class="muted">Sistema avanzado de gestión de novedades de flota multirol y control operativo.</div>
-              <div class="skills" style="margin-top:8px">
-                <span class="chip">HTML/CSS</span><span class="chip">JavaScript</span><span class="chip">PHP</span><span class="chip">MySQL</span><span class="chip">Chart.js</span>
-              </div>
-              <p class="impact">Impacto: Control centralizado de SLA, notificaciones automáticas y dashboards en tiempo real.</p>
-            </div>
 
             <div class="project">
-              <h4><a href="https://fleet360.com.co" target="_blank" class="proj-link">Fleet360</a> <span class="badge" style="float:right;font-size:10px">En Producción</span></h4>
-              <div class="muted">Plataforma base corporativa para control operativo y seguimiento de talleres.</div>
+              <h4><a href="https://www.fleetmaint.com.co" target="_blank" rel="noopener" class="proj-link">Fleet Maint</a> <span class="badge" style="float:right;font-size:10px">En Producción</span></h4>
+              <div class="muted">Sistema de gestión de novedades de flota multirol y control operativo.</div>
               <div class="skills" style="margin-top:8px">
                 <span class="chip">HTML/CSS</span><span class="chip">JavaScript</span><span class="chip">PHP</span><span class="chip">MySQL</span>
               </div>
-              <p class="impact">Impacto: Optimización del flujo inicial de novedades y trazabilidad vehicular.</p>
+              <p class="impact">Impacto: Control centralizado de SLA, notificaciones automáticas y tableros de indicadores en tiempo real.</p>
             </div>
 
             <div class="project">
-              <h4><a href="https://carpioli.com" target="_blank" class="proj-link">Carpioli</a> <span class="badge" style="float:right;font-size:10px">En Producción</span></h4>
+              <h4><a href="https://fleet360.com.co" target="_blank" rel="noopener" class="proj-link">Fleet360</a> <span class="badge" style="float:right;font-size:10px">En Producción</span></h4>
+              <div class="muted">Plataforma corporativa para control operativo y seguimiento de talleres.</div>
+              <div class="skills" style="margin-top:8px">
+                <span class="chip">HTML/CSS</span><span class="chip">JavaScript</span><span class="chip">PHP</span><span class="chip">MySQL</span>
+              </div>
+              <p class="impact">Impacto: Estandarización del registro inicial de novedades y trazabilidad vehicular.</p>
+            </div>
+
+            <div class="project">
+              <h4><a href="https://carpioli.com" target="_blank" rel="noopener" class="proj-link">Carpioli</a> <span class="badge" style="float:right;font-size:10px">En Producción</span></h4>
               <div class="muted">E-commerce con integración de pasarelas de pagos.</div>
               <div class="skills" style="margin-top:8px"><span class="chip">WordPress</span><span class="chip">HTML</span><span class="chip">CSS</span></div>
-              <p class="impact">Impacto: Automatización de ventas digitales y optimización de la experiencia de compra con pasarela integrada.</p>
+              <p class="impact">Impacto: Automatización de ventas digitales y estructuración del seguimiento de pedidos.</p>
             </div>
           </div>
 
           <div class="card">
-            <div class="section-title"><h3>Formación</h3></div>
-            <ul style="margin:0;padding-left:18px;color:var(--muted);font-size:13.5px;line-height:1.7">
-              <li>Tecnólogo en Análisis y Desarrollo de Software – SENA (2025)</li>
-              <li>Curso de Excel Avanzado – Santander Open Academy (2025)</li>
-              <li>Bachiller Académico – Institución Educativa Las Peñas (2021)</li>
+            <div class="section-title"><h3>Educación y Formación</h3></div>
+            <ul class="edu-list">
+              <li><strong>Diplomado en Asistencia Virtual con enfoque en Análisis de Datos</strong> – Grow Up (2025)</li>
+              <li><strong>Curso de Excel Intermedio</strong> – Santander Open Academy (2025)</li>
+              <li><strong>Tecnólogo en Análisis y Desarrollo de Software</strong> – SENA (2025)</li>
             </ul>
           </div>
         </section>
@@ -266,20 +308,20 @@
         <aside>
           <div class="card">
             <div class="section-title"><h3>Habilidades</h3></div>
-            
+
+            <div class="group-title">Datos y Reportes</div>
+            <div class="skills">
+              <span class="chip">Excel Intermedio</span><span class="chip">Google Sheets</span><span class="chip">MySQL</span><span class="chip">SQL</span><span class="chip">Validación de Datos</span>
+            </div>
+
             <div class="group-title">Frontend</div>
             <div class="skills">
-              <span class="chip">HTML5</span><span class="chip">CSS3</span><span class="chip">JavaScript</span><span class="chip">Responsive</span>
+              <span class="chip">HTML5</span><span class="chip">CSS3</span><span class="chip">JavaScript</span><span class="chip">Responsive Design</span>
             </div>
-            
-            <div class="group-title">Backend & Datos</div>
+
+            <div class="group-title">Backend y Herramientas</div>
             <div class="skills">
-              <span class="chip">PHP</span><span class="chip">MySQL</span><span class="chip">Excel</span>
-            </div>
-            
-            <div class="group-title">Herramientas & IA</div>
-            <div class="skills">
-              <span class="chip">Desarrollo Asistido por IA</span><span class="chip">AppSheet</span><span class="chip">WordPress</span><span class="chip">GitHub</span>
+              <span class="chip">PHP</span><span class="chip">AppSheet</span><span class="chip">WordPress</span><span class="chip">GitHub</span>
             </div>
 
             <div class="group-title">Blandas</div>
@@ -289,59 +331,66 @@
           </div>
 
           <div class="card">
+            <div class="section-title"><h3>Enlaces Profesionales</h3></div>
+            <div class="ext-links">
+              <a href="https://www.linkedin.com/in/TU-USUARIO-LINKEDIN" target="_blank" rel="noopener" class="ext-link"><span>LinkedIn</span><span>↗</span></a>
+              <a href="https://anuarperez.github.io/portafolio-anuarperez/" target="_blank" rel="noopener" class="ext-link"><span>Portafolio Web</span><span>↗</span></a>
+              <a href="https://github.com/anuarperez" target="_blank" rel="noopener" class="ext-link"><span>GitHub</span><span>↗</span></a>
+            </div>
+          </div>
+
+          <div class="card">
             <div class="section-title"><h3>Contacto</h3></div>
-            <p class="muted" style="margin-bottom:4px">📧 adjperez2003@gmail.com</p>
-            <p class="muted">📱 301 773 8791</p>
+            <p class="muted" style="margin-bottom:6px">📧 adjperez2003@gmail.com</p>
+            <p class="muted">📱 +57 301 773 8791</p>
           </div>
 
           <div class="card">
-            <div class="section-title"><h3>Idiomas</h3></div>
-            <p class="muted">Español (Nativo)</p>
-            <p class="muted">Inglés (Lectura técnica)</p>
-          </div>
-
-          <div class="card">
-            <div class="section-title"><h3>Disponibilidad</h3></div>
-            <p class="muted">Inmediata · Remoto</p>
+            <div class="section-title"><h3>Idiomas y Disponibilidad</h3></div>
+            <p class="muted" style="margin-bottom:4px">Español (Nativo) · Inglés (Lectura técnica)</p>
+            <p class="muted">Disponibilidad inmediata · 100 % Remoto</p>
           </div>
         </aside>
       </div>
-      
-      <footer style="text-align:center;margin-top:20px;color:var(--muted);font-size:12px">
+
+      <footer style="text-align:center;margin-top:16px;color:var(--muted);font-size:12px">
         © 2026 Anuar de Jesús Pérez Villadiego
       </footer>
     </div>
   </main>
 
-  <!-- PLANTILLA HARVARD PERFECTA PARA IMPRESIÓN/PDF -->
+  <!-- PLANTILLA ATS DE UNA SOLA PÁGINA PARA IMPRESIÓN/PDF -->
   <div id="harvardContainer">
     <h2>Anuar de Jesús Pérez Villadiego</h2>
+    <div class="h-subtitle">Tecnólogo en Análisis y Desarrollo de Software | Gestión de Datos y Sistemas Web</div>
     <div class="h-contact">
-      Corozal, Sucre, Colombia | +57 301 773 8791 | adjperez2003@gmail.com
+      Corozal, Sucre, Colombia | +57 301 773 8791 | adjperez2003@gmail.com |
+      <a href="https://www.linkedin.com/in/TU-USUARIO-LINKEDIN">LinkedIn</a> |
+      <a href="https://anuarperez.github.io/portafolio-anuarperez/">Portafolio</a>
     </div>
 
     <div class="h-section">Perfil Profesional</div>
     <p>
-      Desarrollador web junior especializado en construir interfaces adaptadas a móviles, tabletas y computadores. Combino HTML, CSS y JavaScript con backend en PHP y MySQL para crear sistemas completos en producción. Aplico metodologías ágiles y desarrollo asistido por IA para optimizar procesos y garantizar entregas eficientes.
+      Tecnólogo en Análisis y Desarrollo de Software con formación complementaria en análisis de datos y experiencia en gestión de información, control operativo y desarrollo de sistemas web. Combino Excel Intermedio, SQL (MySQL) y tecnologías web (HTML, CSS, JavaScript, PHP) para recopilar, validar y estructurar registros, elaborar reportes periódicos e implementar tableros de seguimiento en modalidad 100 % remota.
     </p>
 
     <div class="h-section">Experiencia Laboral</div>
     <div class="h-item-header">
       <span>Desarrollador Web Full-Stack (Freelance)</span>
-      <span>Feb 2026 – Actualidad</span>
+      <span>Feb 2026 – Oct 2026</span>
     </div>
     <div class="h-item-sub">
       <span>Proyectos Independientes</span>
       <span>Remoto</span>
     </div>
     <ul>
-      <li>Desarrollo integral de plataformas corporativas para gestión de flotas y control de talleres, incluyendo Fleet Maint y Fleet360 (PHP, JS, MySQL).</li>
-      <li>Implementación de flujos mediante desarrollo asistido por IA para acelerar la lógica de negocio y depuración de código.</li>
-      <li>Migración exitosa de registros históricos desde hojas de cálculo a bases de datos relacionales sin pérdida de información.</li>
-      <li>Implementación de e-commerce Carpioli en WordPress con pasarelas de pagos online.</li>
+      <li>Desarrollo de plataformas web corporativas para gestión operativa y control de talleres, incluyendo Fleet Maint y Fleet360 (PHP, JavaScript, MySQL).</li>
+      <li>Recopilación, validación y migración de registros históricos desde hojas de cálculo hacia bases de datos relacionales sin pérdida de información.</li>
+      <li>Implementación de tableros de seguimiento para visualizar indicadores operativos, estados de atención y tiempos de respuesta (SLA).</li>
+      <li>Implementación de tienda virtual Carpioli en WordPress con pasarelas de pagos online.</li>
     </ul>
 
-    <div class="h-item-header" style="margin-top:6pt;">
+    <div class="h-item-header" style="margin-top:5pt;">
       <span>Auxiliar de Flota y Datos</span>
       <span>Ago 2024 – Feb 2025</span>
     </div>
@@ -350,77 +399,107 @@
       <span>Corozal, Colombia</span>
     </div>
     <ul>
-      <li>Diseño e implementación autónoma de app en AppSheet para digitalizar registro de novedades mecánicas.</li>
-      <li>Gestión de disponibilidad de vehículos y reportes estratégicos con Excel Avanzado.</li>
+      <li>Diseño e implementación autónoma de aplicación en AppSheet para digitalizar y validar el registro diario de novedades mecánicas.</li>
+      <li>Control de disponibilidad de vehículos, actualización de registros operativos y elaboración de reportes periódicos con Excel Intermedio.</li>
     </ul>
 
     <div class="h-section">Proyectos Destacados</div>
     <div class="h-item-header">
-      <span>Fleet Maint (En Producción)</span>
+      <span><a href="https://www.fleetmaint.com.co">Fleet Maint</a> (En Producción)</span>
     </div>
     <ul>
-      <li>Sistema avanzado de gestión de novedades de flota multirol. Impacto: Control centralizado de SLA, notificaciones automáticas y dashboards en tiempo real.</li>
+      <li>Sistema de gestión de novedades de flota multirol y control operativo. Impacto: Control centralizado de SLA, notificaciones automáticas y tableros de indicadores en tiempo real.</li>
     </ul>
 
-    <div class="h-item-header" style="margin-top:4pt;">
-      <span>Fleet360 (En Producción)</span>
+    <div class="h-item-header" style="margin-top:3pt;">
+      <span><a href="https://fleet360.com.co">Fleet360</a> (En Producción)</span>
     </div>
     <ul>
-      <li>Plataforma base corporativa para control operativo y seguimiento de talleres. Impacto: Optimización del flujo inicial de novedades y trazabilidad vehicular.</li>
+      <li>Plataforma corporativa para control operativo y seguimiento de talleres. Impacto: Estandarización del registro inicial de novedades y trazabilidad vehicular.</li>
     </ul>
 
-    <div class="h-item-header" style="margin-top:4pt;">
-      <span>Carpioli (En Producción)</span>
+    <div class="h-item-header" style="margin-top:3pt;">
+      <span><a href="https://carpioli.com">Carpioli</a> (En Producción)</span>
     </div>
     <ul>
-      <li>E-commerce con integración de pasarelas de pagos. Impacto: Automatización de ventas digitales y optimización de la experiencia de compra.</li>
+      <li>E-commerce con integración de pasarelas de pagos. Impacto: Automatización de ventas digitales y estructuración del seguimiento de pedidos.</li>
     </ul>
 
     <div class="h-section">Educación y Formación</div>
     <div class="h-item-header">
+      <span>Diplomado en Asistencia Virtual con enfoque en Análisis de Datos – Grow Up</span>
+      <span>2025</span>
+    </div>
+    <div class="h-item-header" style="margin-top:2pt;">
+      <span>Curso de Excel Intermedio – Santander Open Academy</span>
+      <span>2025</span>
+    </div>
+    <div class="h-item-header" style="margin-top:2pt;">
       <span>Tecnólogo en Análisis y Desarrollo de Software – SENA</span>
       <span>2025</span>
     </div>
-    <div class="h-item-header" style="margin-top:2pt;">
-      <span>Curso de Excel Avanzado – Santander Open Academy</span>
-      <span>2025</span>
-    </div>
-    <div class="h-item-header" style="margin-top:2pt;">
-      <span>Bachiller Académico – Institución Educativa Las Peñas</span>
-      <span>2021</span>
-    </div>
 
     <div class="h-section">Habilidades Técnicas y Competencias</div>
-    <p><strong>Frontend:</strong> HTML5, CSS3, JavaScript, Responsive Design.</p>
-    <p><strong>Backend & Datos:</strong> PHP, MySQL, Excel Avanzado.</p>
-    <p><strong>Herramientas & IA:</strong> Desarrollo Asistido por IA, AppSheet, WordPress, GitHub.</p>
-    <p><strong>Blandas:</strong> Atención al detalle, comunicación escrita, trabajo remoto, resolución de problemas.</p>
+    <div class="h-skills">
+      <p><strong>Datos y Reportes:</strong> Excel Intermedio, Google Sheets, MySQL, SQL, Validación de Datos.</p>
+      <p><strong>Frontend:</strong> HTML5, CSS3, JavaScript, Responsive Design.</p>
+      <p><strong>Backend y Herramientas:</strong> PHP, AppSheet, WordPress, GitHub.</p>
+      <p><strong>Blandas:</strong> Atención al detalle, comunicación escrita, trabajo remoto, resolución de problemas.</p>
+    </div>
   </div>
 
   <script>
-    const text = "Inicializando entorno de desarrollo...";
+    const loader = document.getElementById('loader');
+    const main = document.getElementById('main');
+    const modal = document.getElementById('contactModal');
     const typingEl = document.getElementById('typing');
-    let i = 0;
-    function typeWriter() {
-      if (i < text.length) {
-        typingEl.textContent += text.charAt(i);
-        i++;
-        setTimeout(typeWriter, 30);
-      } else {
-        setTimeout(() => {
-          document.getElementById('loader').classList.add('fade-out');
-          document.getElementById('main').classList.add('show');
-        }, 400);
-      }
+    const text = "Inicializando entorno...";
+
+    function showContent() {
+      loader.classList.add('fade-out');
+      main.classList.add('show');
+      sessionStorage.setItem('cvLoaded', '1');
     }
-    window.addEventListener('load', () => {
-      setTimeout(typeWriter, 200);
-      setTimeout(() => { if(!document.getElementById('main').classList.contains('show')) { document.getElementById('loader').classList.add('fade-out'); document.getElementById('main').classList.add('show'); } }, 2000);
+
+    function openModal() {
+      modal.classList.add('show');
+    }
+
+    function closeModal() {
+      modal.classList.remove('show');
+    }
+
+    modal.addEventListener('click', (e) => {
+      if (e.target === modal) closeModal();
     });
-    document.getElementById('loader').addEventListener('click', () => {
-      document.getElementById('loader').classList.add('fade-out');
-      document.getElementById('main').classList.add('show');
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && modal.classList.contains('show')) closeModal();
     });
+
+    loader.addEventListener('click', showContent);
+
+    if (sessionStorage.getItem('cvLoaded') === '1') {
+      loader.style.display = 'none';
+      main.classList.add('show');
+    } else {
+      let i = 0;
+      function typeWriter() {
+        if (i < text.length) {
+          typingEl.textContent += text.charAt(i);
+          i++;
+          setTimeout(typeWriter, 22);
+        } else {
+          setTimeout(showContent, 250);
+        }
+      }
+      window.addEventListener('load', () => {
+        typeWriter();
+        setTimeout(() => {
+          if (!main.classList.contains('show')) showContent();
+        }, 1200);
+      });
+    }
   </script>
 </body>
 </html>
